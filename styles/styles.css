@@ -1,0 +1,107 @@
+:root {
+  --navy: #123B63;
+  --glacier: #26A9D6;
+  --gold: #F5B51B;
+  --snow: #F4F8FB;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  background-color: var(--snow);
+  color: var(--navy);
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--navy);
+  padding: 10px 30px;
+}
+
+header img {
+  height: 70px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  position: relative;
+}
+
+.hero img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero h1 {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  right: 30px;
+  color: white;
+  background-color: rgba(18, 59, 99, 0.75);
+  padding: 15px 20px;
+  margin: 0;
+}
+
+.mission, .gear-preview {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.gear-preview img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.button {
+  display: inline-block;
+  background-color: var(--gold);
+  color: var(--navy);
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.button:hover {
+  background-color: var(--glacier);
+  color: white;
+}
+
+.gear-preview a {
+  color: var(--glacier);
+  font-weight: 600;
+}
+
+footer {
+  background-color: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 5px 0;
+}
